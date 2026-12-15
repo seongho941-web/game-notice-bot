@@ -4,7 +4,7 @@ name: Game Notice Bot
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/1 * * * *"
 
 permissions:
   contents: write
