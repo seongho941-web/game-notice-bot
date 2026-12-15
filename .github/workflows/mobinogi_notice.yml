@@ -4,7 +4,7 @@ name: Mobinogi Notice Bot
 on:
   schedule:
     # 15분 간격으로 실행
-    - cron: "7,22,37,52 * * * *"
+    - cron: "*/1 * * * *"
 
   workflow_dispatch:
 
